@@ -35,9 +35,6 @@ const Signup: React.FC<SignupProps> = ({ onAuthenticate }) => {
             <div className="mb-8 inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1 text-sm font-medium backdrop-blur">
               Build momentum from day one
             </div>
-            <div className="mb-8">
-              <Logo />
-            </div>
             <h1 className="max-w-md text-3xl font-semibold leading-tight sm:text-4xl">
               Create your Yojnaa account
             </h1>
@@ -45,36 +42,18 @@ const Signup: React.FC<SignupProps> = ({ onAuthenticate }) => {
               Invite calm into your routine with beautifully organized tasks, plans, and reminders.
             </p>
           </div>
-
-          <div className="relative z-10 space-y-3">
-            {[
-              "Set up routines in minutes",
-              "Keep every plan in one place",
-              "Stay consistent with a clear overview",
-            ].map((item) => (
-              <div key={item} className="flex items-center gap-3 rounded-2xl border border-white/15 bg-white/10 px-4 py-3 text-sm text-blue-50 backdrop-blur">
-                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white/15 text-sm font-semibold text-white">
-                  ✓
-                </span>
-                <span>{item}</span>
-              </div>
-            ))}
+          <div className="flex items-center w-full justify-center">
+            <Logo />
           </div>
         </div>
 
         <div className="flex flex-1 items-center justify-center px-6 py-8 sm:px-8 lg:px-10">
-          <div className="w-full max-w-md rounded-[24px] border border-slate-200/70 bg-white p-6 shadow-[0_20px_60px_rgba(15,23,42,0.06)] sm:p-8">
+          <div className="w-full max-w-md rounded-[24px]">
             <div className="mb-6 flex justify-center lg:hidden">
               <div className="inline-flex items-center gap-2 rounded-full border border-[#5F76EA]/10 bg-[#EEF3FF] px-3 py-1 text-sm font-medium text-[#5F76EA]">
                 <span className="h-2.5 w-2.5 rounded-full bg-[#5F76EA]" />
                 Yojnaa
               </div>
-            </div>
-
-            <div className="mb-6">
-              <p className="text-sm font-semibold uppercase tracking-[0.24em] text-[#5F76EA]">Create account</p>
-              <h2 className="mt-2 text-2xl font-semibold text-slate-900">Get started today</h2>
-              <p className="mt-2 text-sm text-slate-500">Join thousands of people organizing their life with Yojnaa.</p>
             </div>
 
             <div className="space-y-3">
