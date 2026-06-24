@@ -13,24 +13,16 @@ const AdminLayout = ({ children }: AdminLayoutProps) => {
   };
 
   return (
-    <div className="flex min-h-screen">
+    <div className="flex min-h-screen bg-[#f8faff]">
       <div
-        className={`transition-all duration-300 fixed md:static top-0 left-0 h-full bg-gray-800 text-white z-50
-          ${toggleBtn ? "w-max" : "w-16"} 
-          ${toggleBtn ? "block" : "block"}
-          ${toggleBtn ? "md:block" : "md:block"}`}
+        className={`fixed inset-y-0 left-0 z-50 h-full overflow-hidden border-r border-white/60 bg-[#E8EEFF] text-white transition-all duration-300 md:sticky md:inset-auto md:h-screen
+          ${toggleBtn ? "w-[340px] translate-x-0" : "w-[92px] -translate-x-full md:translate-x-0"}`}
       >
-        <Sidebar />
+        <Sidebar collapsed={!toggleBtn} />
       </div>
-      <div
-        className={`
-          flex flex-col flex-1 transition-all duration-300
-          ${toggleBtn ? "md:ml-0" : "md:ml-16"}
-          ml-0
-        `}
-      >
+      <div className="flex min-h-screen flex-1 flex-col">
         <Header toggleSideBar={toggleSideBar} />
-        <main className="p-4">{children}</main>
+        <main className="flex-1 overflow-auto p-4">{children}</main>
       </div>
     </div>
   );

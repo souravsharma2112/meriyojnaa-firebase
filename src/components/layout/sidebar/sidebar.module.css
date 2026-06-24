@@ -1,7 +1,9 @@
 .sideBar{
     background-color:  #E8EEFF;
-    height: 100vh;
+    min-height: 100vh;
     padding: 0.7rem 1rem;
+    overflow: hidden;
+    transition: all 0.3s ease;
 }
 
 
@@ -58,31 +60,25 @@
     border-radius: 21px;
     padding: 1rem;
     background-color: #fed96a72;
-    /* height: 70%; */
-    flex-grow: 1;
-    overflow-y: scroll;
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
     overflow-x: hidden;
     scroll-behavior: smooth;
-    scrollbar-width: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
 }
 .sideBarWrapper::-webkit-scrollbar{
-    background-color: red;
-    width: 5px;
- height: 80%;
-    border-radius: 21px;
-    background-color: transparent;
+    width: 0;
+    height: 0;
     display: none;
-}
-.sideBarWrapper::-webkit-scrollbar-thumb{
-    color: #005eff;
-    background-color: #005eff;
 }
 .sideBarList{
     padding-top: 1rem ;
 }
 .sideBarList a{
     padding: .5rem;
-    padding-left: 1rem;
+    padding-left: 0.7rem;
     border-radius: 12px;
     text-shadow: none;
     /* color: #5F76EA; */
@@ -98,7 +94,7 @@
 .sideBarListLogout{
     padding-top: 1.2rem;
     padding-bottom: 0.5rem;
-    padding-left: 1rem;
-    padding-right: 1rem;
+    /* padding-left: 1rem; */
+    /* padding-right: 1rem; */
     width: 100%;
 }
