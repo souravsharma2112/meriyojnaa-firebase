@@ -1,0 +1,104 @@
+.sideBar{
+    background-color:  #E8EEFF;
+    height: 100vh;
+    padding: 0.7rem 1rem;
+}
+
+
+.logo{
+    background-color: #5F76EA;
+    border-radius: 12px;
+}
+
+.logoname{
+    line-height: 1.7rem;
+    color: aliceblue;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+    text-shadow: 1px 1px 0 #000, 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+.logoname span:nth-child(1){
+    font-weight: 800;
+    color: #005eff;
+    color: #f9ffa1;
+    color: #feda6a;
+}
+.logoname span:nth-child(1) span{
+   /* color: #f6ff75; */
+   color: #010944;
+   color:#1e7cff ;
+   color:#CED2EE ;
+   font-weight: 700;
+}
+
+.logoname span:nth-child(2){
+    font-size: clamp(0.7rem , 3vw , 1rem);
+    /* letter-spacing: .12rem; */
+    /* color: #d1e2ff; */
+    /* color: #06002f; */
+    text-align: center;
+    color: #fafafa;
+    font-weight: 600;
+}
+
+.sideBar.hide{
+    width: 0px;
+}
+
+.logo img{
+    width: 100px ;
+    object-fit: contain;
+    border-radius: 12px;
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.7));
+}
+
+.logo span{
+    font-size: clamp(1rem , 3vw , 2rem);
+}
+.sideBarWrapper{
+    border-radius: 21px;
+    padding: 1rem;
+    background-color: #fed96a72;
+    /* height: 70%; */
+    flex-grow: 1;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    scrollbar-width: hidden;
+}
+.sideBarWrapper::-webkit-scrollbar{
+    background-color: red;
+    width: 5px;
+ height: 80%;
+    border-radius: 21px;
+    background-color: transparent;
+    display: none;
+}
+.sideBarWrapper::-webkit-scrollbar-thumb{
+    color: #005eff;
+    background-color: #005eff;
+}
+.sideBarList{
+    padding-top: 1rem ;
+}
+.sideBarList a{
+    padding: .5rem;
+    padding-left: 1rem;
+    border-radius: 12px;
+    text-shadow: none;
+    /* color: #5F76EA; */
+    font-weight: 700;
+}
+.sideBarListA:hover{
+    /* background-color: #5F76EA; */
+    /* background-color: #feda6a; */
+    /* color: #feda6a; */
+    transform: translateX(3px);
+    transition: smooth;
+}
+.sideBarListLogout{
+    padding-top: 1.2rem;
+    padding-bottom: 0.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    width: 100%;
+}
